@@ -18,7 +18,7 @@
 | ----------- | ----------- | ----------- |
 | id          | integer       |  not null, primary key |
 | author_id   | integer       |   not null, index, foreign_key          |
-| title       | string       |    not null,     |
+| title       | string       |    not null, index    |
 | name        |    string     |    not null,    |
 | created_at   | datetime       |     not null,        |
 | updated_at   | datetime       |   not null,     |
