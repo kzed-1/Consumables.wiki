@@ -36,6 +36,8 @@
 | recipe_id   | integer       |   not null, index, foreign_key          |
 | title       | string       |    not null,     |
 | body        |    text     |    not null,    |
+| image_url   |    string     |       |
+| video_url   |    string     |        |
 | created_at   | datetime       |     not null,        |
 | updated_at   | datetime       |   not null,     |
 
@@ -47,6 +49,7 @@
 | id          | integer       |  not null, primary key |
 | recipe_id   | integer       |   not null, index, foreign_key          |
 | user_id       | integer       |    not null, index, foreign_key      |
+| post_id       | integer       |    not null, index, foreign_key      |
 | body        |    text     |    not null,    |
 | created_at   | datetime       |     not null,        |
 | updated_at   | datetime       |   not null,     |
@@ -54,4 +57,6 @@
 1. recipe_id refers to a recipe in recipes table
 2. user_id refers to a user in users table
 3. (user_id, recipe_id):index, unique: true
+4. post_id refers to a comment id in comments table
+
 
