@@ -53,5 +53,5 @@
 
 1. recipe_id refers to a recipe in recipes table
 2. user_id refers to a user in users table
-3. (user_id, project_id):index, unique: true
+3. (user_id, recipe_id):index, unique: true
 
