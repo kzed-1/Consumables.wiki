@@ -13,7 +13,7 @@
 * Logged in users can edit recipes/instructions their own recipes/instructions
 4. Commenting on recipes/instructions (1 day)
 * Logged in users can comment on recipes/instructions
-5. Adding photos and videos to recipes/instructions (3 days)
+5. Adding photos and videos to recipes/instructions (2 days)
 * logged in users can add photos or videos to the steps of their recipes/instructions
 6. Searching recipes/instructions by keyword (2 days)
 * Has a search bar where a user can search for recipes by name or keyword
