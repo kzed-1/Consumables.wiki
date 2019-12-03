@@ -13,7 +13,7 @@
 2. email:index, unqiue: true
 3. session_token:index, unique: true
 
-### Projects
+### Recipes
 | Column name | Datatype    | Details     |
 | ----------- | ----------- | ----------- |
 | id          | integer       |  not null, primary key |
@@ -33,25 +33,25 @@
 | Column name | Datatype    | Details     |
 | ----------- | ----------- | ----------- |
 | id          | integer       |  not null, primary key |
-| project_id   | integer       |   not null, index, foreign_key          |
+| recipe_id   | integer       |   not null, index, foreign_key          |
 | title       | string       |    not null,     |
 | body        |    text     |    not null,    |
 | created_at   | datetime       |     not null,        |
 | updated_at   | datetime       |   not null,     |
 
-1. project_id refers to a project in projects table
+1. recipe_id refers to a recipe in recipes table
 
 ### Comments
 | Column name | Datatype    | Details     |
 | ----------- | ----------- | ----------- |
 | id          | integer       |  not null, primary key |
-| project_id   | integer       |   not null, index, foreign_key          |
+| recipe_id   | integer       |   not null, index, foreign_key          |
 | user_id       | integer       |    not null, index, foreign_key      |
 | body        |    text     |    not null,    |
 | created_at   | datetime       |     not null,        |
 | updated_at   | datetime       |   not null,     |
 
-1. project_id refers to a project in project table
+1. recipe_id refers to a recipe in recipes table
 2. user_id refers to a user in users table
 3. (user_id, project_id):index, unique: true
 
