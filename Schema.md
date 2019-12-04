@@ -42,6 +42,7 @@
 | updated_at   | datetime       |   not null,     |
 
 1. recipe_id refers to a recipe in recipes table
+2. recipe_id:index
 
 ### Comments
 | Column name | Datatype    | Details     |
@@ -56,6 +57,43 @@
 1. recipe_id refers to a recipe in recipes table
 2. user_id refers to a user in users table
 3. (user_id, recipe_id):index, unique: true
+4. recipe_id:index
+5. user_id:index
 
 
+### Images
+| Column name | Datatype    | Details     |
+| ----------- | ----------- | ----------- |
+| id          | integer       |  not null, primary key |
+| step_id   | integer       |   not null, index, foreign_key          |
+| recipe_id   | integer       |   not null, index, foreign_key          |
+| user_id       | integer       |    not null, index, foreign_key      |
+| image_url        |    string     |    not null,    |
+| created_at   | datetime       |     not null,        |
+| updated_at   | datetime       |   not null,     |
 
+1. recipe_id refers to a recipe in recipes table
+2. user_id refers to a user in users table
+3. step_id refers to a step in steps table
+4. recipe_id:index
+5. user_id:index
+6. step_id:index
+
+
+### Videos
+| Column name | Datatype    | Details     |
+| ----------- | ----------- | ----------- |
+| id          | integer       |  not null, primary key |
+| step_id   | integer       |   not null, index, foreign_key          |
+| recipe_id   | integer       |   not null, index, foreign_key          |
+| user_id       | integer       |    not null, index, foreign_key      |
+| video_url        |    string     |    not null,    |
+| created_at   | datetime       |     not null,        |
+| updated_at   | datetime       |   not null,     |
+
+1. recipe_id refers to a recipe in recipes table
+2. user_id refers to a user in users table
+3. step_id refers to a step in steps table
+4. recipe_id:index
+5. user_id:index
+6. step_id:index
