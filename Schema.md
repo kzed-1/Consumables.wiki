@@ -36,8 +36,6 @@
 | recipe_id   | integer       |   not null, index, foreign_key          |
 | title       | string       |    not null,     |
 | body        |    text     |    not null,    |
-| image_url   |    string     |       |
-| video_url   |    string     |        |
 | created_at   | datetime       |     not null,        |
 | updated_at   | datetime       |   not null,     |
 
@@ -66,8 +64,6 @@
 | ----------- | ----------- | ----------- |
 | id          | integer       |  not null, primary key |
 | step_id   | integer       |   not null, index, foreign_key          |
-| recipe_id   | integer       |   not null, index, foreign_key          |
-| user_id       | integer       |    not null, index, foreign_key      |
 | image_url        |    string     |    not null,    |
 | created_at   | datetime       |     not null,        |
 | updated_at   | datetime       |   not null,     |
@@ -75,9 +71,7 @@
 1. recipe_id refers to a recipe in recipes table
 2. user_id refers to a user in users table
 3. step_id refers to a step in steps table
-4. recipe_id:index
-5. user_id:index
-6. step_id:index
+4. step_id:index
 
 
 ### Videos
@@ -85,8 +79,6 @@
 | ----------- | ----------- | ----------- |
 | id          | integer       |  not null, primary key |
 | step_id   | integer       |   not null, index, foreign_key          |
-| recipe_id   | integer       |   not null, index, foreign_key          |
-| user_id       | integer       |    not null, index, foreign_key      |
 | video_url        |    string     |    not null,    |
 | created_at   | datetime       |     not null,        |
 | updated_at   | datetime       |   not null,     |
@@ -94,6 +86,4 @@
 1. recipe_id refers to a recipe in recipes table
 2. user_id refers to a user in users table
 3. step_id refers to a step in steps table
-4. recipe_id:index
-5. user_id:index
-6. step_id:index
+4. step_id:index
