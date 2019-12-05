@@ -1,10 +1,10 @@
 Our components are organized as follows:
 
-*.   Root
-    * App
-      * NavBar
+*   Root
+    *    App
+      *     NavBar
       * (main component goes here)
-      * Footer
+      *     Footer
 
 the following routes, in App will render between      NavBar and      Footer.
 *      /
@@ -18,13 +18,13 @@ the following routes, in App will render between      NavBar and      Footer.
       *     StepsIndex
           *    StepsIndexItem
 *     /users/:userId
-    *   ProfileComponent
-    *   RecipeEditForm
+    *    ProfileComponent
+    *    RecipeEditForm
 *     /recipes/new
     *    RecipesForm 
 *     /recipes/recipeId
     *    RecipesShow
         *    StepsIndex
-              *StepIndexItem
-        *    CommentsForm
+              *    StepIndexItem
+        *.   CommentsForm
 
