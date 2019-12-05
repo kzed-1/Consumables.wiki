@@ -29,6 +29,6 @@ the following routes, in App will render between      NavBar and      Footer.
         * `StepsIndex`
              * `StepIndexItem`
         * `CommentsForm`
-            *'addImage
+            *`addImage`
 
 
