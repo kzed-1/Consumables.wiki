@@ -26,5 +26,5 @@ the following routes, in App will render between      NavBar and      Footer.
     *    RecipesShow
         *    StepsIndex
               *    StepIndexItem
-        *.   CommentsForm
+        *   CommentsForm
 
