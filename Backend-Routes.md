@@ -13,7 +13,7 @@ HTML#
 *     DELETE /api/session - log out
 
 ## recipes
-*    GET /api/recipes - return all the recipes
+*.    GET /api/recipes - return all the recipes
 *    GET /api/recipes/:id - return the individual recipe page
 *    POST /api/recipes/ - create a recipe
 *    PATCH /api/recipes/:id - edit a recipe
