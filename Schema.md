@@ -67,9 +67,8 @@
 | updated_at   | datetime       |   not null,     |
 
 1. recipe_id refers to a recipe in recipes table
-2. user_id refers to a user in users table
-3. step_id refers to a step in steps table
-4. step_id:index
+2. step_id refers to a step in steps table
+3. step_id:index
 
 
 ### Videos
@@ -81,6 +80,5 @@
 | updated_at   | datetime       |   not null,     |
 
 1. recipe_id refers to a recipe in recipes table
-2. user_id refers to a user in users table
-3. step_id refers to a step in steps table
-4. step_id:index
+2. step_id refers to a step in steps table
+3. step_id:index
