@@ -63,7 +63,6 @@
 | ----------- | ----------- | ----------- |
 | id          | integer       |  not null, primary key |
 | step_id   | integer       |   not null, index, foreign_key          |
-| image_url        |    string     |    not null,    |
 | created_at   | datetime       |     not null,        |
 | updated_at   | datetime       |   not null,     |
 
@@ -78,7 +77,6 @@
 | ----------- | ----------- | ----------- |
 | id          | integer       |  not null, primary key |
 | step_id   | integer       |   not null, index, foreign_key          |
-| video_url        |    string     |    not null,    |
 | created_at   | datetime       |     not null,        |
 | updated_at   | datetime       |   not null,     |
 
