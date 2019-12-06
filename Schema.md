@@ -9,7 +9,7 @@
 | created_at   | datetime       |     not null,        |
 | updated_at   | datetime       |   not null,     |
 
-1. username:index, unqiue: true
+1. username:index, unique: true
 2. email:index, unqiue: true
 3. session_token:index, unique: true
 
