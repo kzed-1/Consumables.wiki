@@ -21,7 +21,6 @@
 | title       | string       |    not null, index    |
 | name        |    string     |    not null,    |
 | body        |    text     |    not null,    |
-| supplies        |    text     |        |
 | created_at   | datetime       |     not null,        |
 | updated_at   | datetime       |   not null,     |
 
