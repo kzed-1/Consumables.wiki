@@ -11,7 +11,7 @@ Our components are organized as follows:
 
 the following routes, in App will render between the `NavBar` and the `Footer`.
 * `/`
-    * `Frontpage`
+    * `FrontPage`
 
 * `/login`
     * `SessionForm`
