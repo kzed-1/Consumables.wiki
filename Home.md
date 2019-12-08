@@ -1,1 +1,1 @@
-Welcome to the makeables wiki!
+Welcome to the Edibles wiki!
