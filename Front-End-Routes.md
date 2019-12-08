@@ -25,7 +25,7 @@ the following routes, in App will render between      NavBar and      Footer.
     * `createrecipebutton`
 * `/recipes/new`
     * `RecipesForm (modal that asks for a title)`
-* `/recipes/:recipesId/edit
+* `/recipes/:recipesId/edit`
     * `addRecipesForm`
     * `addimagescomponent`
 * `/recipes/:recipeId`
@@ -35,7 +35,7 @@ the following routes, in App will render between      NavBar and      Footer.
         * `CommentsForm`
 * `/recipes/:recipeId/edit/steps/:stepId`
     * `addimagescomponent`
-        * `StepsForm` (title, and body)
+        * `StepsForm (title, and body)`
                       
 
 
