@@ -28,11 +28,11 @@ the following routes, in App will render between      NavBar and      Footer.
     * `RecipesForm`
 * `/recipes/edit/step/:step_id`
     * `StepForm`
-* `/recipes/recipeId`
+* `/recipes/:recipeId`
     * `RecipesShow`
         * `StepsIndex`
              * `StepIndexItem`
-        * `CommentsForm`
-             * `addImage`
+    * `CommentsForm`
+             
 
 
