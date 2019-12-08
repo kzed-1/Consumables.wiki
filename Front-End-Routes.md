@@ -24,17 +24,17 @@ the following routes, in App will render between      NavBar and      Footer.
     *  `RecipeEditbutton`
     * `createrecipebutton`
 * `/recipes/new`
-    * `RecipesForm` (modal that asks for a title)
+    * `RecipesForm (modal that asks for a title)`
 * `/recipes/:recipesId/edit
-    *`addRecipesForm`
-    *`addimagescomponent`
+    * `addRecipesForm`
+    * `addimagescomponent`
 * `/recipes/:recipeId`
     * `RecipesShow`
         * `StepsIndex`
              * `StepIndexItem`
         * `CommentsForm`
 * `/recipes/:recipeId/edit/steps/:stepId`
-    *`addimagescomponent`
+    * `addimagescomponent`
         * `StepsForm` (title, and body)
                       
 
