@@ -20,42 +20,22 @@
         author_id: 1,
         title: "orange sorbet",
         body: "...",
-        supplies: "..."
+        steps: [
+           {
+             id: 1
+             recipe_id: 2,
+             title: "cut apples",
+             body: "...",
+           },
 
-      },
-      2: {
-        id: 2,
-        author_id: 2,
-        title: "apple pie",
-        body: "...",
-        supplies: "..."
-      },
-
-    },
-
-    steps: {
-      1: {
-        recipe_id: 2,
-        title: "cut apples",
-        body: "...",
-      },
-      2: { 
-        recipe_id: 2,
-        title: "make crust",
-        body: "...",
-      },
-      3: {
-        recipe_id: 2,
-        title: "fill pie",
-        body: "...",
-      },
-      8: {
-        recipe_id: 1,
-        title: "put sorbet in freezer",
-        body: "...",
-        image_url: "...",
-      },
-    },
+           { 
+             id: 2
+             recipe_id: 2,
+             title: "make crust",
+             body: "...",
+           },
+        ]
+     }
 
     comments: {
       1: {
