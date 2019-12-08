@@ -6,35 +6,43 @@ Our components are organized as follows:
         * `login/signup`
         * `links to projects`
         * `Search bar`
-
       * (main component goes here)
       * `Footer`
 
-the following routes, in App will render between      NavBar and      Footer.
+the following routes, in App will render between the `NavBar` and the `Footer`.
 * `/`
     * `Frontpage`
+
 * `/login`
     * `SessionForm`
+
 * `/signup`
     * `SessionForm`
+
 * `/recipes`
     * `RecipesIndex`
+
 * `/users/:userId`
     * `ProfileComponent`
-    *  `RecipeEditbutton`
-    * `createrecipebutton`
+    *  `recipeEditButton`
+    * `createRecipeButton`
+
 * `/recipes/new`
     * `RecipesForm (modal that asks for a title)`
+
 * `/recipes/:recipesId/edit`
-    * `addRecipesForm`
-    * `addimagescomponent`
+    * `AddRecipesForm`
+    * `AddImages`
+
 * `/recipes/:recipeId`
     * `RecipesShow`
         * `StepsIndex`
              * `StepIndexItem`
-        * `CommentsForm`
+        * `CommentsForm` 
+             * `CommentsIndex`
+
 * `/recipes/:recipeId/edit/steps/:stepId`
-    * `addimagescomponent`
+    * `AddImages`
         * `StepsForm (title, and body)`
                       
 
