@@ -61,7 +61,7 @@
         step_id: 1,
         user_id: 2,
         image_url: "./...",
-    }
+     }
     },
      
     videos: {
