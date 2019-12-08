@@ -3,6 +3,10 @@ Our components are organized as follows:
 * `Root`
     * `App`
       * `NavBar`
+        * `login/signup`
+        * `links to projects`
+        * `Search bar`
+
       * (main component goes here)
       * `Footer`
 
