@@ -26,7 +26,7 @@
 
 1. author_id refers to a user in users table
 2. author_id:index
-3. title: index
+3. title:index
 
 ### Steps
 | Column name | Datatype    | Details     |
@@ -46,14 +46,14 @@
 | ----------- | ----------- | ----------- |
 | id          | integer       |  not null, primary key |
 | recipe_id   | integer       |   not null, index, foreign_key          |
-| user_id       | integer       |    not null, index, foreign_key      |
+| commenter_id       | integer       |    not null, index, foreign_key      |
 | body        |    text     |    not null,    |
 | created_at   | datetime       |     not null,        |
 | updated_at   | datetime       |   not null,     |
 
 1. recipe_id refers to a recipe in recipes table
-2. user_id refers to a user in users table
-3. (user_id, recipe_id):index, unique: true
+2. commenter_id refers to a user in users table
+3. (commenter_id, recipe_id):index, unique: true
 4. recipe_id:index
 5. user_id:index
 
@@ -66,9 +66,9 @@
 | created_at   | datetime       |     not null,        |
 | updated_at   | datetime       |   not null,     |
 
-1. recipe_id refers to a recipe in recipes table
-2. step_id refers to a step in steps table
-3. step_id:index
+
+1. step_id refers to a step in the steps table
+2. step_id:index
 
 
 ### Videos
@@ -79,6 +79,5 @@
 | created_at   | datetime       |     not null,        |
 | updated_at   | datetime       |   not null,     |
 
-1. recipe_id refers to a recipe in recipes table
-2. step_id refers to a step in steps table
-3. step_id:index
+1. step_id refers to a step in the steps table
+2. step_id:index
