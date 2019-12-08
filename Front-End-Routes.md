@@ -33,6 +33,7 @@ the following routes, in App will render between the `NavBar` and the `Footer`.
 * `/recipes/:recipesId/edit`
     * `AddRecipesForm`
     * `AddImages`
+    * `AddStep`
 
 * `/recipes/:recipeId`
     * `RecipesShow`
@@ -43,7 +44,7 @@ the following routes, in App will render between the `NavBar` and the `Footer`.
 
 * `/recipes/:recipeId/edit/steps/:stepId`
     * `AddImages`
-        * `StepsForm (title, and body)`
+    * `StepsForm (title, and body)`
                       
 
 
