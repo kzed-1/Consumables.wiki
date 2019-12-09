@@ -20,7 +20,7 @@
         author_id: 1,
         title: "orange sorbet",
         body: "...",
-      steps: [
+     steps: [
            {
              id: 2
              recipe_id: 1,
