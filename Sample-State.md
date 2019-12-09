@@ -20,17 +20,17 @@
         author_id: 1,
         title: "orange sorbet",
         body: "...",
-        steps: [
+      steps: [
            {
-             id: 1
-             recipe_id: 2,
+             id: 2
+             recipe_id: 1,
              title: "cut apples",
              body: "...",
            },
 
            { 
-             id: 2
-             recipe_id: 2,
+             id: 3
+             recipe_id: 1,
              title: "make crust",
              body: "...",
            },
