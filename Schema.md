@@ -55,7 +55,7 @@
 2. commenter_id refers to a user in users table
 3. (commenter_id, recipe_id):index, unique: true
 4. recipe_id:index
-5. user_id:index
+
 
 
 ### Images
