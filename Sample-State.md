@@ -53,13 +53,11 @@
     images: {
       1: {
         step_id: 2,
-        user_id: 1,
         image_url: "./...",
       },
 
       2: {
         step_id: 1,
-        user_id: 2,
         image_url: "./...",
      }
     },
