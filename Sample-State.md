@@ -15,27 +15,30 @@
     },
 
     recipes: {
-      1: {
+      2: {
         id: 1,
         author_id: 1,
         title: "orange sorbet",
         body: "...",
-     steps: [
-           {
-             id: 2
-             recipe_id: 1,
-             title: "cut apples",
-             body: "...",
-           },
-
-           { 
-             id: 3
-             recipe_id: 1,
-             title: "make crust",
-             body: "...",
-           },
-        ]
+        steps_instruction: [1, 2, 3]
      }
+
+    steps: {
+      1: {
+        recipe_id: 2,
+        title: "cut apples",
+        body: "...",
+      },
+      2: { 
+        recipe_id: 2,
+        title: "make crust",
+        body: "...",
+      },
+      3: {
+        recipe_id: 2,
+        title: "fill pie",
+        body: "...",
+      },
 
     comments: {
       1: {
