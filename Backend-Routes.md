@@ -19,11 +19,6 @@
 * `PATCH` `/api/recipes/:id` - edit a recipe
 * `DELETE` `/api/recipes/:id` - delete a recipe 
 
-## Comments 
-* `POST` `/api/recipes/:recipe_id/comments` - make a comment 
-* `PATCH` `/api/recipes/:recipe_id/comments/:id` - edit a comment
-* `DELETE` `/api/recipes/:recipe_id/comments/:id` - delete a comment
-
 ## Search
 * `GET` `/api/search/:keyword` - return project that includes the keyword
 
