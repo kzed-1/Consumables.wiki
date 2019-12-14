@@ -41,22 +41,6 @@
 1. recipe_id refers to a recipe in recipes table
 2. recipe_id:index
 
-### Comments
-| Column name | Datatype    | Details     |
-| ----------- | ----------- | ----------- |
-| id          | integer       |  not null, primary key |
-| recipe_id   | integer       |   not null, index, foreign_key          |
-| commenter_id       | integer       |    not null, index, foreign_key      |
-| body        |    text     |    not null,    |
-| created_at   | datetime       |     not null,        |
-| updated_at   | datetime       |   not null,     |
-
-1. recipe_id refers to a recipe in recipes table
-2. commenter_id refers to a user in users table
-3. (commenter_id, recipe_id):index, unique: true
-4. recipe_id:index
-
-
 
 ### Images
 | Column name | Datatype    | Details     |
