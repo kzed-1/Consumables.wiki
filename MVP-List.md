@@ -7,12 +7,12 @@
  * User can sign up for an account, log in or log out of their account
  * User can't make instructions/recipes or comments without signing in to their account 
  * A user is allowed to peruse instructions/recipes without having an account
-### 3. Projects (2 days)
+### 3. Recipes (2 days)
  * Users can view recipes/instructions
  * Logged in users can create recipes/instructions
- * Logged in users can edit recipes/instructions their own recipes/instructions
-### 4. Commenting on recipes/instructions (1 day)
- * Logged in users can comment on recipes/instructions
+ * Logged in users can edit/delete their own recipes/instructions
+### 4. Steps for recipes (1 day)
+ * Logged in users can make steps for recipes/instructions
 ### 5. Adding photos and videos to recipes/instructions (2 days)
  * logged in users can add photos or videos to the steps of their recipes/instructions
 ### 6. Searching recipes/instructions by keyword (2 days)
