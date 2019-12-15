@@ -19,6 +19,12 @@
 * `PATCH` `/api/recipes/:id` - edit a recipe
 * `DELETE` `/api/recipes/:id` - delete a recipe 
 
+## Steps
+* `GET` `/api/recipes/:id/steps/:id` - returns an individual step
+* `POST` `/api/recipes/:id/steps/` - create a recipe
+* `PATCH` `/api/recipes/:id/steps/:id` - edit a recipe
+* `DELETE` `/api/recipes/:id/steps/:id` - delete a recipe
+
 ## Search
 * `GET` `/api/search/:keyword` - return project that includes the keyword
 
