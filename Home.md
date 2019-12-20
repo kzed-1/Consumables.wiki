@@ -1,1 +1,1 @@
-Welcome to the Edibles wiki!
+Welcome to the Consumables wiki!
